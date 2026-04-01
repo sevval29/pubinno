@@ -1,0 +1,243 @@
+@PubinnoApi_HostAddress = http://localhost:5084
+
+GET {{PubinnoApi_HostAddress}}/health
+Accept: application/json
+X-API-Key: secret
+###
+POST {{PubinnoApi_HostAddress}}/v1/pours
+Content-Type: application/json
+X-API-Key: secret
+
+{
+  "eventId": "3f1f2b3c-8b1a-4c2b-9c23-9f2d2e8a1b11",
+  "deviceId": "tap-001",
+  "locationId": "istanbul-kadikoy-01",
+  "productId": "guinness",
+  "startedAt": "2026-02-18T10:15:00Z",
+  "endedAt": "2026-02-18T10:15:06Z",
+  "volumeMl": 568
+}
+###
+POST {{PubinnoApi_HostAddress}}/v1/pours
+Content-Type: application/json
+X-API-Key: secret
+
+{
+  "eventId": "4a2f3b4c-9b2a-4d3b-8d34-0a3e3f9b2c22",
+  "deviceId": "tap-001",
+  "locationId": "istanbul-besiktas-01",
+  "productId": "ipa",
+  "startedAt": "2026-02-18T11:00:00Z",
+  "endedAt": "2026-02-18T11:00:05Z",
+  "volumeMl": 473
+}
+
+###
+
+POST {{PubinnoApi_HostAddress}}/v1/pours
+Content-Type: application/json
+X-API-Key: secret
+
+{
+  "eventId": "5b3a4c5d-0c3b-4e4c-1e45-1a4f4a0c3d33",
+  "deviceId": "tap-002",
+  "locationId": "london-soho-01",
+  "productId": "lager",
+  "startedAt": "2026-02-18T12:00:00Z",
+  "endedAt": "2026-02-18T12:00:08Z",
+  "volumeMl": 330
+}
+
+###
+
+POST {{PubinnoApi_HostAddress}}/v1/pours
+Content-Type: application/json
+X-API-Key: secret
+
+{
+  "eventId": "6c4a5d6e-1d4c-4f5d-2f56-2a5a5b1d4e44",
+  "deviceId": "tap-001",
+  "locationId": "istanbul-kadikoy-01",
+  "productId": "guinness",
+  "startedAt": "2026-02-18T13:00:00Z",
+  "endedAt": "2026-02-18T13:00:10Z",
+  "volumeMl": 568
+}
+
+###
+POST {{PubinnoApi_HostAddress}}/v1/pours
+Content-Type: application/json
+X-API-Key: secret
+
+{
+  "eventId": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
+  "deviceId": "tap-001",
+  "locationId": "istanbul-kadikoy-01",
+  "productId": "guinness",
+  "startedAt": "2026-02-18T10:15:00Z",
+  "endedAt": "2026-02-18T10:15:06Z",
+  "volumeMl": 568
+}
+
+###
+
+POST {{PubinnoApi_HostAddress}}/v1/pours
+Content-Type: application/json
+X-API-Key: secret
+
+{
+  "eventId": "e83f44e5-b6a7-4f8c-8d0e-8f2a3b4c5b6e",
+  "deviceId": "tap-0061",
+  "locationId": "istanbul-kadikoy-01",
+  "productId": "ipıa",
+  "startedAt": "2026-02-18T11:00:00Z",
+  "endedAt": "2026-02-18T11:00:05Z",
+  "volumeMl": 473
+}
+
+###
+
+POST {{PubinnoApi_HostAddress}}/v1/pours
+Content-Type: application/json
+X-API-Key: secret
+
+{
+  "eventId": "f3d4e3a4-a7b8-4c9d-0e1f-2a3b4c5d6e7f",
+  "deviceId": "tap-002",
+  "locationId": "london-soho-01",
+  "productId": "lager",
+  "startedAt": "2026-02-18T12:00:00Z",
+  "endedAt": "2026-02-18T12:00:08Z",
+  "volumeMl": 330
+}
+
+###
+
+POST {{PubinnoApi_HostAddress}}/v1/pours
+Content-Type: application/json
+X-API-Key: secret
+
+{
+  "eventId": "d4e5f6a7-b8c9-4d0e-1f2a-3b4c5d6e7f8a",
+  "deviceId": "tap-002",
+  "locationId": "london-soho-01",
+  "productId": "stout",
+  "startedAt": "2026-02-18T13:00:00Z",
+  "endedAt": "2026-02-18T13:00:10Z",
+  "volumeMl": 500
+}
+
+###
+
+POST {{PubinnoApi_HostAddress}}/v1/pours
+Content-Type: application/json
+X-API-Key: secret
+
+{
+  "eventId": "e5f6a7b8-c9d0-4e1f-2a3b-4c5d6e7f8a9b",
+  "deviceId": "tap-003",
+  "locationId": "ankara-cankaya-01",
+  "productId": "efes-pilsen",
+  "startedAt": "2026-02-18T14:00:00Z",
+  "endedAt": "2026-02-18T14:00:07Z",
+  "volumeMl": 400
+}
+
+###
+
+POST {{PubinnoApi_HostAddress}}/v1/pours
+Content-Type: application/json
+X-API-Key: secret
+
+{
+  "eventId": "f6a7b8c9-d0e1-4f2a-3b4c-5d6e7f8a9b0c",
+  "deviceId": "tap-003",
+  "locationId": "izmir-alsancak-01",
+  "productId": "tuborg-gold",
+  "startedAt": "2026-02-18T15:00:00Z",
+  "endedAt": "2026-02-18T15:00:09Z",
+  "volumeMl": 284
+}
+
+###
+GET {{PubinnoApi_HostAddress}}/v1/taps/tap-001/summary?from=2026-02-18T00:00:00Z&to=2026-02-19T00:00:00Z
+Accept: application/json
+X-API-Key: secret
+
+###
+POST {{PubinnoApi_HostAddress}}/v1/pours
+Content-Type: application/json
+X-API-Key: secret
+
+{
+  "eventId": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
+  "deviceId": "tap-001",
+  "locationId": "istanbul-kadikoy-01",
+  "productId": "efes-malt",
+  "startedAt": "2026-02-18T10:00:00Z",
+  "endedAt": "2026-02-18T10:00:06Z",
+  "volumeMl": 5688
+}
+###
+POST {{PubinnoApi_HostAddress}}/v1/pours
+Content-Type: application/json
+X-API-Key: secret
+
+{
+  "eventId": "f1c",
+  "deviceId": "tap-001",
+  "locationId": "istanbul-kadikoy-01",
+  "productId": "guinness",
+  "startedAt": "2026-02-18T10:00:00Z",
+  "endedAt": "2026-02-18T10:00:06Z",
+  "volumeMl": 568
+}
+###
+POST {{PubinnoApi_HostAddress}}/v1/pours
+Content-Type: application/json
+X-API-Key: secret
+
+{
+  "eventId": "f54c5e6f-7a8b-4c9d-0e1f-2a3b4c5d6e7f",
+  "deviceId": "tap-002",
+  "locationId": "istanbul-besiktas-01",
+  "productId": "efes-malt",
+  "startedAt": "2026-02-18T12:00:00Z",
+  "endedAt": "2026-02-18T12:00:08Z",
+  "volumeMl": 568
+}
+
+###
+POST {{PubinnoApi_HostAddress}}/v1/pours
+Content-Type: application/json
+X-API-Key: secret
+
+{
+  "eventId": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
+  "deviceId": "tap-001",
+  "locationId": "istanbul-kadikoy-01",
+  "productId": "guinness",
+  "startedAt": "2026-02-18T11:00:00Z",
+  "endedAt": "2026-02-18T10:50:00Z",
+  "volumeMl": 568
+}
+###
+
+
+###
+
+POST {{PubinnoApi_HostAddress}}/v1/pours
+Content-Type: application/json
+X-API-Key: secret
+
+{
+  "eventId": "f9e1f2a3-b4c5-4d6e-7f8a-9b0c1d2e3f4a",
+  "deviceId": "tap-002",
+  "locationId": "izmir-alsancak-01",
+  "productId": "tuborg-amber",
+  "startedAt": "2026-03-18T19:00:00Z",
+  "endedAt": "2026-04-18T19:00:09Z",
+  "volumeMl": 200
+}
+
+###
