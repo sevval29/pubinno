@@ -12,6 +12,11 @@ public static class CreatePourValidator
             error = "Invalid productId";
             return false;
         }
+        if (string.IsNullOrEmpty(req.LocationId))
+        {
+            error = "locationId is required";
+            return false;
+        }
 
         if (!StaticData.LocationIds.Contains(req.LocationId))
         {

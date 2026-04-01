@@ -231,9 +231,9 @@ Content-Type: application/json
 X-API-Key: secret
 
 {
-  "eventId": "f9e1f2a3-b4c5-4d6e-7f8a-9b0c1d2e3f4a",
+  "eventId": "f9a1f2a3-b4c5-406e-7f8a-9b0c1d2e3f4a",
   "deviceId": "tap-002",
-  "locationId": "izmir-alsancak-01",
+  "locationId": "",
   "productId": "tuborg-amber",
   "startedAt": "2026-03-18T19:00:00Z",
   "endedAt": "2026-04-18T19:00:09Z",

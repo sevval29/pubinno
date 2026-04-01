@@ -33,3 +33,4 @@
 /Users/tr-kpmgmobdev1/RiderProjects/PubinnoApi/PubinnoApi/obj/Debug/net10.0/PubinnoApi.pdb
 /Users/tr-kpmgmobdev1/RiderProjects/PubinnoApi/PubinnoApi/obj/Debug/net10.0/PubinnoApi.genruntimeconfig.cache
 /Users/tr-kpmgmobdev1/RiderProjects/PubinnoApi/PubinnoApi/obj/Debug/net10.0/ref/PubinnoApi.dll
+/Users/tr-kpmgmobdev1/RiderProjects/PubinnoApi/PubinnoApi/obj/Debug/net10.0/PubinnoApi.sourcelink.json
